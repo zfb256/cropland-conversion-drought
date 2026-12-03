@@ -1,0 +1,5 @@
+group,n,wc_veg,wc_crop,fcs2000_veg,fcs2021_veg
+persist,3000,0.80733,0.12167,0.65933,0.70867
+reversing,2889,0.5514,0.37625,0.52925,0.48806
+"reversing, vegetation in CLCD 2021",991,0.66599,0.26135,0.60242,0.60242
+"reversing, not vegetation in CLCD 2021",1898,0.49157,0.43625,0.49104,0.42835

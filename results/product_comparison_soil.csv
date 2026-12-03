@@ -1,0 +1,225 @@
+component,var,sample,adjust,term,n,cells,est,se,ci_lo,ci_hi,p,blocks
+chronic,smci50,all cells,year,clcd_orig,63938,4055,0.37875,0.067535,0.24419,0.51332,3.3448e-07,75
+chronic,smci50,all cells,year,clcd_persist,63938,4055,0.69806,0.11662,0.46569,0.93044,7.1307e-08,75
+chronic,smci50,all cells,year,yrcc_orig,63938,4055,0.21563,0.081433,0.053375,0.37789,0.0098908,75
+chronic,smci50,all cells,year,yrcc_persist,63938,4055,0.21606,0.081537,0.053598,0.37853,0.0098404,75
+chronic,smci50,all cells,year,yrcc_persist - clcd_persist,63938,4055,-0.482,0.13871,-0.75839,-0.20561,0.00085853,75
+chronic,smci50,all cells,year,clcd: persist - orig,63938,4055,0.31931,0.080628,0.15865,0.47996,0.00017057,75
+chronic,smci50,all cells,year,yrcc: persist - orig,63938,4055,0.00043103,0.00062354,-0.00081139,0.0016735,0.49156,75
+chronic,smci50,all cells,region2,clcd_orig,63938,4055,0.079595,0.053491,-0.026988,0.18618,0.141,75
+chronic,smci50,all cells,region2,clcd_persist,63938,4055,0.26409,0.095036,0.074722,0.45345,0.0069118,75
+chronic,smci50,all cells,region2,yrcc_orig,63938,4055,0.19701,0.10381,-0.0098438,0.40387,0.061633,75
+chronic,smci50,all cells,region2,yrcc_persist,63938,4055,0.19721,0.10387,-0.0097486,0.40417,0.061504,75
+chronic,smci50,all cells,region2,yrcc_persist - clcd_persist,63938,4055,-0.066873,0.11179,-0.28963,0.15588,0.55154,75
+chronic,smci50,all cells,region2,clcd: persist - orig,63938,4055,0.18449,0.060021,0.064896,0.30409,0.0029591,75
+chronic,smci50,all cells,region2,yrcc: persist - orig,63938,4055,0.0002012,0.00061191,-0.001018,0.0014205,0.74323,75
+chronic,smci50,upland cells (>=1000 m),year,clcd_orig,50064,3193,0.36162,0.076161,0.20979,0.51344,1.0165e-05,73
+chronic,smci50,upland cells (>=1000 m),year,clcd_persist,50064,3193,0.58076,0.10419,0.37305,0.78846,4.0836e-07,73
+chronic,smci50,upland cells (>=1000 m),year,yrcc_orig,50064,3193,0.088148,0.080492,-0.072309,0.2486,0.27711,73
+chronic,smci50,upland cells (>=1000 m),year,yrcc_persist,50064,3193,0.088837,0.080608,-0.071851,0.24952,0.27409,73
+chronic,smci50,upland cells (>=1000 m),year,yrcc_persist - clcd_persist,50064,3193,-0.49192,0.11014,-0.71149,-0.27235,2.8916e-05,73
+chronic,smci50,upland cells (>=1000 m),year,clcd: persist - orig,50064,3193,0.21914,0.056522,0.10646,0.33181,0.00023124,73
+chronic,smci50,upland cells (>=1000 m),year,yrcc: persist - orig,50064,3193,0.00068882,0.00060361,-0.00051445,0.0018921,0.25758,73
+chronic,smci50,upland cells (>=1000 m),region2,clcd_orig,50064,3193,0.0974,0.054986,-0.012212,0.20701,0.080731,73
+chronic,smci50,upland cells (>=1000 m),region2,clcd_persist,50064,3193,0.24763,0.094699,0.058849,0.43641,0.010865,73
+chronic,smci50,upland cells (>=1000 m),region2,yrcc_orig,50064,3193,0.14541,0.10743,-0.068757,0.35958,0.18014,73
+chronic,smci50,upland cells (>=1000 m),region2,yrcc_persist,50064,3193,0.14605,0.10761,-0.068467,0.36057,0.17895,73
+chronic,smci50,upland cells (>=1000 m),region2,yrcc_persist - clcd_persist,50064,3193,-0.10157,0.099953,-0.30083,0.097677,0.31292,73
+chronic,smci50,upland cells (>=1000 m),region2,clcd: persist - orig,50064,3193,0.15023,0.052303,0.045963,0.25449,0.0053508,73
+chronic,smci50,upland cells (>=1000 m),region2,yrcc: persist - orig,50064,3193,0.00064311,0.0005604,-0.00047402,0.0017602,0.25493,73
+chronic,smci100,all cells,year,clcd_orig,63938,4055,0.46286,0.071853,0.31969,0.60603,1.059e-08,75
+chronic,smci100,all cells,year,clcd_persist,63938,4055,0.83889,0.11776,0.60426,1.0735,5.768e-10,75
+chronic,smci100,all cells,year,yrcc_orig,63938,4055,0.27153,0.087654,0.09688,0.44619,0.0027549,75
+chronic,smci100,all cells,year,yrcc_persist,63938,4055,0.27179,0.08777,0.096908,0.44668,0.0027643,75
+chronic,smci100,all cells,year,yrcc_persist - clcd_persist,63938,4055,-0.5671,0.13904,-0.84414,-0.29005,0.00011298,75
+chronic,smci100,all cells,year,clcd: persist - orig,63938,4055,0.37603,0.08656,0.20355,0.5485,4.3826e-05,75
+chronic,smci100,all cells,year,yrcc: persist - orig,63938,4055,0.00025762,0.00047378,-0.0006864,0.0012016,0.58824,75
+chronic,smci100,all cells,region2,clcd_orig,63938,4055,0.12178,0.060537,0.0011598,0.2424,0.047893,75
+chronic,smci100,all cells,region2,clcd_persist,63938,4055,0.35275,0.11643,0.12077,0.58474,0.0033695,75
+chronic,smci100,all cells,region2,yrcc_orig,63938,4055,0.24533,0.1178,0.010613,0.48005,0.04074,75
+chronic,smci100,all cells,region2,yrcc_persist,63938,4055,0.24543,0.11791,0.010491,0.48037,0.040846,75
+chronic,smci100,all cells,region2,yrcc_persist - clcd_persist,63938,4055,-0.10732,0.14694,-0.40011,0.18546,0.46746,75
+chronic,smci100,all cells,region2,clcd: persist - orig,63938,4055,0.23097,0.080195,0.071181,0.39076,0.0051961,75
+chronic,smci100,all cells,region2,yrcc: persist - orig,63938,4055,9.8931e-05,0.00048257,-0.0008626,0.0010605,0.83813,75
+chronic,smci100,upland cells (>=1000 m),year,clcd_orig,50064,3193,0.42253,0.082316,0.25843,0.58662,2.3304e-06,73
+chronic,smci100,upland cells (>=1000 m),year,clcd_persist,50064,3193,0.67445,0.10516,0.46482,0.88407,1.3059e-08,73
+chronic,smci100,upland cells (>=1000 m),year,yrcc_orig,50064,3193,0.13321,0.08157,-0.029397,0.29582,0.10682,73
+chronic,smci100,upland cells (>=1000 m),year,yrcc_persist,50064,3193,0.13354,0.08171,-0.029348,0.29642,0.10656,73
+chronic,smci100,upland cells (>=1000 m),year,yrcc_persist - clcd_persist,50064,3193,-0.54091,0.11037,-0.76093,-0.32089,5.7e-06,73
+chronic,smci100,upland cells (>=1000 m),year,clcd: persist - orig,50064,3193,0.25192,0.05334,0.14559,0.35825,1.1172e-05,73
+chronic,smci100,upland cells (>=1000 m),year,yrcc: persist - orig,50064,3193,0.00032731,0.000429,-0.00052788,0.0011825,0.44798,73
+chronic,smci100,upland cells (>=1000 m),region2,clcd_orig,50064,3193,0.12413,0.063644,-0.0027411,0.251,0.055022,73
+chronic,smci100,upland cells (>=1000 m),region2,clcd_persist,50064,3193,0.28836,0.11063,0.067825,0.50889,0.011109,73
+chronic,smci100,upland cells (>=1000 m),region2,yrcc_orig,50064,3193,0.17428,0.12085,-0.066622,0.41519,0.15359,73
+chronic,smci100,upland cells (>=1000 m),region2,yrcc_persist,50064,3193,0.17459,0.12105,-0.066717,0.41589,0.15356,73
+chronic,smci100,upland cells (>=1000 m),region2,yrcc_persist - clcd_persist,50064,3193,-0.11377,0.13686,-0.38659,0.15905,0.40856,73
+chronic,smci100,upland cells (>=1000 m),region2,clcd: persist - orig,50064,3193,0.16423,0.060144,0.044332,0.28412,0.0079445,73
+chronic,smci100,upland cells (>=1000 m),region2,yrcc: persist - orig,50064,3193,0.00030277,0.00043593,-0.00056624,0.0011718,0.48958,73
+chronic,cci,all cells,year,clcd_orig,63938,4055,0.092413,0.076981,-0.060975,0.2458,0.23379,75
+chronic,cci,all cells,year,clcd_persist,63938,4055,0.13956,0.1239,-0.10732,0.38644,0.26365,75
+chronic,cci,all cells,year,yrcc_orig,63938,4055,0.18513,0.050388,0.084731,0.28553,0.00044874,75
+chronic,cci,all cells,year,yrcc_persist,63938,4055,0.18501,0.050447,0.084492,0.28553,0.00045881,75
+chronic,cci,all cells,year,yrcc_persist - clcd_persist,63938,4055,0.045449,0.12033,-0.19432,0.28522,0.70674,75
+chronic,cci,all cells,year,clcd: persist - orig,63938,4055,0.047148,0.065343,-0.08305,0.17735,0.47285,75
+chronic,cci,all cells,year,yrcc: persist - orig,63938,4055,-0.0001206,0.00051212,-0.001141,0.00089982,0.81447,75
+chronic,cci,all cells,region2,clcd_orig,63938,4055,-0.063267,0.055678,-0.17421,0.047673,0.25949,75
+chronic,cci,all cells,region2,clcd_persist,63938,4055,-0.077956,0.072014,-0.22145,0.065534,0.28254,75
+chronic,cci,all cells,region2,yrcc_orig,63938,4055,0.12376,0.042895,0.038288,0.20923,0.0051225,75
+chronic,cci,all cells,region2,yrcc_persist,63938,4055,0.1231,0.042637,0.038145,0.20806,0.005093,75
+chronic,cci,all cells,region2,yrcc_persist - clcd_persist,63938,4055,0.20106,0.090144,0.021441,0.38067,0.028753,75
+chronic,cci,all cells,region2,clcd: persist - orig,63938,4055,-0.014689,0.041344,-0.097068,0.06769,0.72338,75
+chronic,cci,all cells,region2,yrcc: persist - orig,63938,4055,-0.00065728,0.00091084,-0.0024722,0.0011576,0.4728,75
+chronic,cci,upland cells (>=1000 m),year,clcd_orig,50064,3193,0.052532,0.060796,-0.068663,0.17373,0.39042,73
+chronic,cci,upland cells (>=1000 m),year,clcd_persist,50064,3193,0.064055,0.0856,-0.10659,0.2347,0.45672,73
+chronic,cci,upland cells (>=1000 m),year,yrcc_orig,50064,3193,0.13721,0.055403,0.026761,0.24765,0.015619,73
+chronic,cci,upland cells (>=1000 m),year,yrcc_persist,50064,3193,0.13697,0.055523,0.026285,0.24765,0.01601,73
+chronic,cci,upland cells (>=1000 m),year,yrcc_persist - clcd_persist,50064,3193,0.072914,0.081498,-0.089548,0.23538,0.37394,73
+chronic,cci,upland cells (>=1000 m),year,clcd: persist - orig,50064,3193,0.011522,0.049996,-0.088143,0.11119,0.81838,73
+chronic,cci,upland cells (>=1000 m),year,yrcc: persist - orig,50064,3193,-0.00023621,0.00063997,-0.001512,0.0010396,0.71314,73
+chronic,cci,upland cells (>=1000 m),region2,clcd_orig,50064,3193,-0.062106,0.0451,-0.15201,0.0278,0.17276,73
+chronic,cci,upland cells (>=1000 m),region2,clcd_persist,50064,3193,-0.056264,0.066124,-0.18808,0.075551,0.39765,73
+chronic,cci,upland cells (>=1000 m),region2,yrcc_orig,50064,3193,0.13151,0.048344,0.035136,0.22788,0.008172,73
+chronic,cci,upland cells (>=1000 m),region2,yrcc_persist,50064,3193,0.1306,0.047976,0.034965,0.22624,0.0081271,73
+chronic,cci,upland cells (>=1000 m),region2,yrcc_persist - clcd_persist,50064,3193,0.18687,0.085568,0.016292,0.35744,0.032231,73
+chronic,cci,upland cells (>=1000 m),region2,clcd: persist - orig,50064,3193,0.0058415,0.045266,-0.084394,0.096078,0.89768,73
+chronic,cci,upland cells (>=1000 m),region2,yrcc: persist - orig,50064,3193,-0.00090393,0.0010494,-0.0029959,0.0011881,0.39191,73
+chronic,sm,all cells,year,clcd_orig,63938,4055,-0.079443,0.055541,-0.19011,0.031224,0.15682,75
+chronic,sm,all cells,year,clcd_persist,63938,4055,-0.10852,0.069712,-0.24742,0.030385,0.12382,75
+chronic,sm,all cells,year,yrcc_orig,63938,4055,-0.020644,0.048973,-0.11822,0.076937,0.67459,75
+chronic,sm,all cells,year,yrcc_persist,63938,4055,-0.020599,0.049055,-0.11834,0.077146,0.67577,75
+chronic,sm,all cells,year,yrcc_persist - clcd_persist,63938,4055,0.087919,0.064927,-0.041451,0.21729,0.17982,75
+chronic,sm,all cells,year,clcd: persist - orig,63938,4055,-0.029075,0.033336,-0.095498,0.037348,0.38593,75
+chronic,sm,all cells,year,yrcc: persist - orig,63938,4055,4.4942e-05,0.00021439,-0.00038224,0.00047212,0.83453,75
+chronic,sm,all cells,region2,clcd_orig,63938,4055,-0.041934,0.054578,-0.15068,0.066815,0.44473,75
+chronic,sm,all cells,region2,clcd_persist,63938,4055,-0.12677,0.081762,-0.28968,0.036148,0.12531,75
+chronic,sm,all cells,region2,yrcc_orig,63938,4055,-0.082868,0.050254,-0.183,0.017265,0.10339,75
+chronic,sm,all cells,region2,yrcc_persist,63938,4055,-0.082743,0.050337,-0.18304,0.017555,0.10446,75
+chronic,sm,all cells,region2,yrcc_persist - clcd_persist,63938,4055,0.044023,0.073006,-0.10145,0.18949,0.54835,75
+chronic,sm,all cells,region2,clcd: persist - orig,63938,4055,-0.084833,0.048971,-0.18241,0.012744,0.087385,75
+chronic,sm,all cells,region2,yrcc: persist - orig,63938,4055,0.00012473,0.00033159,-0.00053598,0.00078545,0.70787,75
+chronic,sm,upland cells (>=1000 m),year,clcd_orig,50064,3193,-0.035338,0.068968,-0.17282,0.10215,0.60995,73
+chronic,sm,upland cells (>=1000 m),year,clcd_persist,50064,3193,-0.039211,0.090675,-0.21997,0.14155,0.66671,73
+chronic,sm,upland cells (>=1000 m),year,yrcc_orig,50064,3193,-0.027025,0.056782,-0.14022,0.086168,0.63555,73
+chronic,sm,upland cells (>=1000 m),year,yrcc_persist,50064,3193,-0.027085,0.056879,-0.14047,0.086301,0.63538,73
+chronic,sm,upland cells (>=1000 m),year,yrcc_persist - clcd_persist,50064,3193,0.012126,0.080749,-0.14884,0.1731,0.88105,73
+chronic,sm,upland cells (>=1000 m),year,clcd: persist - orig,50064,3193,-0.0038736,0.041662,-0.086925,0.079178,0.92618,73
+chronic,sm,upland cells (>=1000 m),year,yrcc: persist - orig,50064,3193,-5.9767e-05,0.00018427,-0.0004271,0.00030757,0.74662,73
+chronic,sm,upland cells (>=1000 m),region2,clcd_orig,50064,3193,0.030255,0.05708,-0.083532,0.14404,0.59771,73
+chronic,sm,upland cells (>=1000 m),region2,clcd_persist,50064,3193,0.0051956,0.083147,-0.16055,0.17095,0.95035,73
+chronic,sm,upland cells (>=1000 m),region2,yrcc_orig,50064,3193,-0.041802,0.05081,-0.14309,0.059487,0.4134,73
+chronic,sm,upland cells (>=1000 m),region2,yrcc_persist,50064,3193,-0.041778,0.05098,-0.1434,0.059849,0.41521,73
+chronic,sm,upland cells (>=1000 m),region2,yrcc_persist - clcd_persist,50064,3193,-0.046973,0.073947,-0.19438,0.10044,0.52729,73
+chronic,sm,upland cells (>=1000 m),region2,clcd: persist - orig,50064,3193,-0.02506,0.047732,-0.12021,0.070093,0.60119,73
+chronic,sm,upland cells (>=1000 m),region2,yrcc: persist - orig,50064,3193,2.3984e-05,0.00035595,-0.00068559,0.00073356,0.94647,73
+acute,sm,all cells,year,clcd_orig,33043,4029,-0.12961,0.14231,-0.41316,0.15394,0.36536,75
+acute,sm,all cells,year,clcd_persist,33043,4029,-0.18365,0.2221,-0.62619,0.2589,0.41098,75
+acute,sm,all cells,year,yrcc_orig,33043,4029,-0.082753,0.10442,-0.29081,0.1253,0.43058,75
+acute,sm,all cells,year,yrcc_persist,33043,4029,-0.083541,0.10456,-0.29188,0.1248,0.42687,75
+acute,sm,all cells,year,yrcc_persist - clcd_persist,33043,4029,0.1001,0.25768,-0.41333,0.61354,0.69877,75
+acute,sm,all cells,year,clcd: persist - orig,33043,4029,-0.054034,0.10637,-0.26598,0.15791,0.61298,75
+acute,sm,all cells,year,yrcc: persist - orig,33043,4029,-0.00078845,0.00087904,-0.00254,0.00096309,0.37266,75
+acute,sm,all cells,region2,clcd_orig,33043,4029,-0.029616,0.10954,-0.24789,0.18866,0.78764,75
+acute,sm,all cells,region2,clcd_persist,33043,4029,-0.079378,0.19198,-0.4619,0.30315,0.68046,75
+acute,sm,all cells,region2,yrcc_orig,33043,4029,-0.011574,0.065294,-0.14168,0.11853,0.85979,75
+acute,sm,all cells,region2,yrcc_persist,33043,4029,-0.011239,0.065482,-0.14172,0.11924,0.8642,75
+acute,sm,all cells,region2,yrcc_persist - clcd_persist,33043,4029,0.068139,0.21174,-0.35376,0.49003,0.7485,75
+acute,sm,all cells,region2,clcd: persist - orig,33043,4029,-0.049762,0.11192,-0.27277,0.17325,0.6579,75
+acute,sm,all cells,region2,yrcc: persist - orig,33043,4029,0.00033531,0.00059843,-0.00085708,0.0015277,0.57695,75
+acute,sm,upland cells (>=1000 m),year,clcd_orig,25300,3167,-0.33889,0.1185,-0.57511,-0.10266,0.0055428,73
+acute,sm,upland cells (>=1000 m),year,clcd_persist,25300,3167,-0.5522,0.17122,-0.89353,-0.21087,0.0018951,73
+acute,sm,upland cells (>=1000 m),year,yrcc_orig,25300,3167,-0.12316,0.106,-0.33446,0.088147,0.24912,73
+acute,sm,upland cells (>=1000 m),year,yrcc_persist,25300,3167,-0.12403,0.10615,-0.33564,0.087586,0.24651,73
+acute,sm,upland cells (>=1000 m),year,yrcc_persist - clcd_persist,25300,3167,0.42817,0.22111,-0.012598,0.86895,0.056733,73
+acute,sm,upland cells (>=1000 m),year,clcd: persist - orig,25300,3167,-0.21332,0.093775,-0.40025,-0.026378,0.025901,73
+acute,sm,upland cells (>=1000 m),year,yrcc: persist - orig,25300,3167,-0.00087206,0.0011427,-0.00315,0.0014059,0.44786,73
+acute,sm,upland cells (>=1000 m),region2,clcd_orig,25300,3167,-0.10817,0.079467,-0.26659,0.050243,0.17769,73
+acute,sm,upland cells (>=1000 m),region2,clcd_persist,25300,3167,-0.24983,0.14111,-0.53112,0.031461,0.080876,73
+acute,sm,upland cells (>=1000 m),region2,yrcc_orig,25300,3167,-0.048728,0.063794,-0.1759,0.078443,0.44746,73
+acute,sm,upland cells (>=1000 m),region2,yrcc_persist,25300,3167,-0.048474,0.063931,-0.17592,0.07897,0.45079,73
+acute,sm,upland cells (>=1000 m),region2,yrcc_persist - clcd_persist,25300,3167,0.20135,0.16012,-0.11785,0.52055,0.21264,73
+acute,sm,upland cells (>=1000 m),region2,clcd: persist - orig,25300,3167,-0.14166,0.107,-0.35496,0.071652,0.18974,73
+acute,sm,upland cells (>=1000 m),region2,yrcc: persist - orig,25300,3167,0.00025412,0.0005686,-0.00087937,0.0013876,0.65628,73
+acute,smci50,all cells,year,clcd_orig,33043,4029,-0.014314,0.18158,-0.37612,0.34749,0.93738,75
+acute,smci50,all cells,year,clcd_persist,33043,4029,-0.027196,0.22591,-0.47733,0.42294,0.9045,75
+acute,smci50,all cells,year,yrcc_orig,33043,4029,-0.0021589,0.096685,-0.19481,0.19049,0.98225,75
+acute,smci50,all cells,year,yrcc_persist,33043,4029,-0.0037258,0.096944,-0.19689,0.18944,0.96945,75
+acute,smci50,all cells,year,yrcc_persist - clcd_persist,33043,4029,0.02347,0.24888,-0.47244,0.51938,0.92512,75
+acute,smci50,all cells,year,clcd: persist - orig,33043,4029,-0.012882,0.080034,-0.17235,0.14659,0.87257,75
+acute,smci50,all cells,year,yrcc: persist - orig,33043,4029,-0.0015669,0.0010297,-0.0036186,0.00048491,0.13236,75
+acute,smci50,all cells,region2,clcd_orig,33043,4029,0.13912,0.12774,-0.11541,0.39365,0.27965,75
+acute,smci50,all cells,region2,clcd_persist,33043,4029,0.14245,0.17411,-0.20446,0.48937,0.41587,75
+acute,smci50,all cells,region2,yrcc_orig,33043,4029,-0.099936,0.09193,-0.28311,0.083239,0.28053,75
+acute,smci50,all cells,region2,yrcc_persist,33043,4029,-0.10146,0.092073,-0.28492,0.081999,0.27405,75
+acute,smci50,all cells,region2,yrcc_persist - clcd_persist,33043,4029,-0.24392,0.20294,-0.64829,0.16046,0.23324,75
+acute,smci50,all cells,region2,clcd: persist - orig,33043,4029,0.0033332,0.070859,-0.13786,0.14452,0.96261,75
+acute,smci50,all cells,region2,yrcc: persist - orig,33043,4029,-0.0015255,0.00094403,-0.0034065,0.00035556,0.11037,75
+acute,smci50,upland cells (>=1000 m),year,clcd_orig,25300,3167,-0.17558,0.1641,-0.50271,0.15154,0.28819,73
+acute,smci50,upland cells (>=1000 m),year,clcd_persist,25300,3167,-0.23973,0.21471,-0.66775,0.18829,0.26792,73
+acute,smci50,upland cells (>=1000 m),year,yrcc_orig,25300,3167,-0.075129,0.11409,-0.30257,0.15231,0.51233,73
+acute,smci50,upland cells (>=1000 m),year,yrcc_persist,25300,3167,-0.076866,0.11452,-0.30516,0.15142,0.50423,73
+acute,smci50,upland cells (>=1000 m),year,yrcc_persist - clcd_persist,25300,3167,0.16286,0.22905,-0.29375,0.61947,0.47937,73
+acute,smci50,upland cells (>=1000 m),year,clcd: persist - orig,25300,3167,-0.064143,0.090842,-0.24523,0.11695,0.48241,73
+acute,smci50,upland cells (>=1000 m),year,yrcc: persist - orig,25300,3167,-0.001737,0.0014051,-0.004538,0.0010641,0.22042,73
+acute,smci50,upland cells (>=1000 m),region2,clcd_orig,25300,3167,0.073282,0.11933,-0.16459,0.31116,0.54107,73
+acute,smci50,upland cells (>=1000 m),region2,clcd_persist,25300,3167,0.074783,0.1614,-0.24696,0.39652,0.64451,73
+acute,smci50,upland cells (>=1000 m),region2,yrcc_orig,25300,3167,-0.12414,0.10477,-0.33299,0.084701,0.23992,73
+acute,smci50,upland cells (>=1000 m),region2,yrcc_persist,25300,3167,-0.1257,0.10489,-0.33479,0.083399,0.23471,73
+acute,smci50,upland cells (>=1000 m),region2,yrcc_persist - clcd_persist,25300,3167,-0.20048,0.18981,-0.57887,0.17791,0.29441,73
+acute,smci50,upland cells (>=1000 m),region2,clcd: persist - orig,25300,3167,0.0015012,0.074316,-0.14665,0.14965,0.98394,73
+acute,smci50,upland cells (>=1000 m),region2,yrcc: persist - orig,25300,3167,-0.0015512,0.001148,-0.0038396,0.00073732,0.18086,73
+acute,smci100,all cells,year,clcd_orig,33043,4029,-0.055833,0.17013,-0.39482,0.28315,0.7437,75
+acute,smci100,all cells,year,clcd_persist,33043,4029,-0.089918,0.20553,-0.49944,0.3196,0.66302,75
+acute,smci100,all cells,year,yrcc_orig,33043,4029,-0.04892,0.15527,-0.3583,0.26046,0.7536,75
+acute,smci100,all cells,year,yrcc_persist,33043,4029,-0.050143,0.15555,-0.36007,0.25979,0.74808,75
+acute,smci100,all cells,year,yrcc_persist - clcd_persist,33043,4029,0.039776,0.24262,-0.44366,0.52321,0.87023,75
+acute,smci100,all cells,year,clcd: persist - orig,33043,4029,-0.034085,0.070758,-0.17507,0.1069,0.63143,75
+acute,smci100,all cells,year,yrcc: persist - orig,33043,4029,-0.0012225,0.00097622,-0.0031676,0.00072269,0.21442,75
+acute,smci100,all cells,region2,clcd_orig,33043,4029,0.15412,0.11071,-0.066482,0.37472,0.16808,75
+acute,smci100,all cells,region2,clcd_persist,33043,4029,0.13601,0.15025,-0.16337,0.43538,0.36828,75
+acute,smci100,all cells,region2,yrcc_orig,33043,4029,-0.14632,0.1314,-0.40814,0.1155,0.26907,75
+acute,smci100,all cells,region2,yrcc_persist,33043,4029,-0.14726,0.1316,-0.40948,0.11497,0.26678,75
+acute,smci100,all cells,region2,yrcc_persist - clcd_persist,33043,4029,-0.28326,0.21589,-0.71343,0.1469,0.19354,75
+acute,smci100,all cells,region2,clcd: persist - orig,33043,4029,-0.018109,0.080076,-0.17766,0.14145,0.82171,75
+acute,smci100,all cells,region2,yrcc: persist - orig,33043,4029,-0.00093226,0.001079,-0.0030823,0.0012177,0.39038,75
+acute,smci100,upland cells (>=1000 m),year,clcd_orig,25300,3167,-0.21652,0.15517,-0.52585,0.092812,0.1672,73
+acute,smci100,upland cells (>=1000 m),year,clcd_persist,25300,3167,-0.27146,0.19269,-0.65559,0.11266,0.1632,73
+acute,smci100,upland cells (>=1000 m),year,yrcc_orig,25300,3167,-0.11248,0.18709,-0.48543,0.26047,0.54957,73
+acute,smci100,upland cells (>=1000 m),year,yrcc_persist,25300,3167,-0.11385,0.18749,-0.4876,0.2599,0.5456,73
+acute,smci100,upland cells (>=1000 m),year,yrcc_persist - clcd_persist,25300,3167,0.15761,0.23464,-0.31014,0.62536,0.50392,73
+acute,smci100,upland cells (>=1000 m),year,clcd: persist - orig,25300,3167,-0.054946,0.073035,-0.20054,0.090646,0.45431,73
+acute,smci100,upland cells (>=1000 m),year,yrcc: persist - orig,25300,3167,-0.0013682,0.0013025,-0.0039647,0.0012283,0.29704,73
+acute,smci100,upland cells (>=1000 m),region2,clcd_orig,25300,3167,0.08255,0.10038,-0.11756,0.28266,0.41359,73
+acute,smci100,upland cells (>=1000 m),region2,clcd_persist,25300,3167,0.10131,0.12304,-0.14395,0.34658,0.41297,73
+acute,smci100,upland cells (>=1000 m),region2,yrcc_orig,25300,3167,-0.14701,0.14877,-0.44358,0.14957,0.32641,73
+acute,smci100,upland cells (>=1000 m),region2,yrcc_persist,25300,3167,-0.1479,0.149,-0.44492,0.14912,0.32421,73
+acute,smci100,upland cells (>=1000 m),region2,yrcc_persist - clcd_persist,25300,3167,-0.24921,0.20372,-0.65532,0.15689,0.22519,73
+acute,smci100,upland cells (>=1000 m),region2,clcd: persist - orig,25300,3167,0.018764,0.077034,-0.1348,0.17233,0.80825,73
+acute,smci100,upland cells (>=1000 m),region2,yrcc: persist - orig,25300,3167,-0.00089513,0.0012343,-0.0033557,0.0015654,0.47068,73
+acute,pml_etr,all cells,year,clcd_orig,33043,4029,0.11228,0.16624,-0.21896,0.44352,0.50151,75
+acute,pml_etr,all cells,year,clcd_persist,33043,4029,0.021688,0.21811,-0.41291,0.45629,0.92106,75
+acute,pml_etr,all cells,year,yrcc_orig,33043,4029,-0.54455,0.20623,-0.95546,-0.13363,0.010091,75
+acute,pml_etr,all cells,year,yrcc_persist,33043,4029,-0.54406,0.20647,-0.95547,-0.13266,0.010242,75
+acute,pml_etr,all cells,year,yrcc_persist - clcd_persist,33043,4029,-0.56575,0.18614,-0.93664,-0.19486,0.0032755,75
+acute,pml_etr,all cells,year,clcd: persist - orig,33043,4029,-0.090594,0.092534,-0.27497,0.093785,0.33076,75
+acute,pml_etr,all cells,year,yrcc: persist - orig,33043,4029,0.00048414,0.00067569,-0.00086219,0.0018305,0.47593,75
+acute,pml_etr,all cells,region2,clcd_orig,33043,4029,0.19212,0.069626,0.053383,0.33085,0.0072968,75
+acute,pml_etr,all cells,region2,clcd_persist,33043,4029,0.13723,0.12336,-0.10856,0.38303,0.26953,75
+acute,pml_etr,all cells,region2,yrcc_orig,33043,4029,-0.17261,0.19765,-0.56644,0.22122,0.38532,75
+acute,pml_etr,all cells,region2,yrcc_persist,33043,4029,-0.17182,0.19721,-0.56476,0.22113,0.38644,75
+acute,pml_etr,all cells,region2,yrcc_persist - clcd_persist,33043,4029,-0.30905,0.16285,-0.63353,0.015433,0.061626,75
+acute,pml_etr,all cells,region2,clcd: persist - orig,33043,4029,-0.054882,0.083137,-0.22054,0.11077,0.51122,75
+acute,pml_etr,all cells,region2,yrcc: persist - orig,33043,4029,0.00079474,0.0011031,-0.0014032,0.0029927,0.4735,75
+acute,pml_etr,upland cells (>=1000 m),year,clcd_orig,25300,3167,0.2914,0.17433,-0.056117,0.63892,0.098951,73
+acute,pml_etr,upland cells (>=1000 m),year,clcd_persist,25300,3167,0.37815,0.22613,-0.07263,0.82893,0.09881,73
+acute,pml_etr,upland cells (>=1000 m),year,yrcc_orig,25300,3167,-0.40947,0.22459,-0.85718,0.038234,0.072421,73
+acute,pml_etr,upland cells (>=1000 m),year,yrcc_persist,25300,3167,-0.40879,0.22499,-0.85731,0.03972,0.07339,73
+acute,pml_etr,upland cells (>=1000 m),year,yrcc_persist - clcd_persist,25300,3167,-0.78694,0.21732,-1.2202,-0.35372,0.00054241,73
+acute,pml_etr,upland cells (>=1000 m),year,clcd: persist - orig,25300,3167,0.086746,0.091871,-0.096395,0.26989,0.34821,73
+acute,pml_etr,upland cells (>=1000 m),year,yrcc: persist - orig,25300,3167,0.00067771,0.00069744,-0.00071262,0.002068,0.33445,73
+acute,pml_etr,upland cells (>=1000 m),region2,clcd_orig,25300,3167,0.22776,0.069041,0.090128,0.36539,0.0015108,73
+acute,pml_etr,upland cells (>=1000 m),region2,clcd_persist,25300,3167,0.23219,0.1123,0.0083144,0.45606,0.042282,73
+acute,pml_etr,upland cells (>=1000 m),region2,yrcc_orig,25300,3167,-0.20098,0.19213,-0.58399,0.18203,0.29905,73
+acute,pml_etr,upland cells (>=1000 m),region2,yrcc_persist,25300,3167,-0.20006,0.19138,-0.58157,0.18146,0.29936,73
+acute,pml_etr,upland cells (>=1000 m),region2,yrcc_persist - clcd_persist,25300,3167,-0.43225,0.17237,-0.77587,-0.08863,0.01441,73
+acute,pml_etr,upland cells (>=1000 m),region2,clcd: persist - orig,25300,3167,0.0044304,0.076948,-0.14896,0.15782,0.95425,73
+acute,pml_etr,upland cells (>=1000 m),region2,yrcc: persist - orig,25300,3167,0.0009171,0.0010086,-0.0010934,0.0029276,0.36622,73

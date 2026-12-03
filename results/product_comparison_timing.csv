@@ -1,0 +1,10 @@
+definition,quantity,cells,clcd_minus_yrcc_years,corr
+orig,change over 1 years,4161,,0.07266
+orig,change over 3 years,4161,,0.1183
+orig,change over 5 years,4161,,0.12434
+orig,share net of cell and region-year effects,4161,,0.12818
+persist,change over 1 years,4161,,0.069108
+persist,change over 3 years,4161,,0.14068
+persist,change over 5 years,4161,,0.16106
+persist,share net of cell and region-year effects,4161,,0.2364
+persist,"mean year of onset, cells above 5% in both",2304,4.816,0.089122

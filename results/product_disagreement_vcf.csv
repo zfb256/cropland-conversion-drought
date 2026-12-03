@@ -1,0 +1,31 @@
+treatment,component,var,variant,term,est,se,ci_lo,ci_hi,p,blocks
+clcd_orig,veg,vcf_tree,baseline,c,1.2474,0.26434,0.72069,1.7741,1.0945e-05,75
+clcd_orig,veg,vcf_tree,cell trends,c,0.64811,0.22884,0.19213,1.1041,0.0059531,75
+clcd_orig,veg,vcf_tree,lead test,c,1.1868,0.29354,0.60195,1.7717,0.00012789,75
+clcd_orig,veg,vcf_tree,lead test,lead3,-0.15335,0.37044,-0.89146,0.58477,0.6801,75
+clcd_orig,veg,vcf_tree,first differences,c,0.45937,0.31158,-0.16146,1.0802,0.14463,75
+clcd_orig,veg,vcf_nontree,baseline,c,-3.2676,0.9452,-5.151,-1.3843,0.00090848,75
+clcd_orig,veg,vcf_nontree,cell trends,c,-1.5712,0.72989,-3.0255,-0.11683,0.03461,75
+clcd_orig,veg,vcf_nontree,lead test,c,-4.0568,1.0307,-6.1106,-2.003,0.00018556,75
+clcd_orig,veg,vcf_nontree,lead test,lead3,-1.9978,0.62714,-3.2474,-0.74824,0.0021151,75
+clcd_orig,veg,vcf_nontree,first differences,c,-1.4611,1.1032,-3.6593,0.7372,0.18947,75
+clcd_persist,veg,vcf_tree,baseline,c,1.4254,0.46851,0.49186,2.3589,0.0032469,75
+clcd_persist,veg,vcf_tree,cell trends,c,1.9004,0.38282,1.1376,2.6632,4.2879e-06,75
+clcd_persist,veg,vcf_tree,lead test,c,1.9949,0.56466,0.86975,3.12,0.00071227,75
+clcd_persist,veg,vcf_tree,lead test,lead3,-2.6527,0.84086,-4.3282,-0.97725,0.0023224,75
+clcd_persist,veg,vcf_tree,first differences,c,0.89266,0.59559,-0.29409,2.0794,0.13819,75
+clcd_persist,veg,vcf_nontree,baseline,c,-4.6632,1.3653,-7.3837,-1.9427,0.001037,75
+clcd_persist,veg,vcf_nontree,cell trends,c,-4.2142,1.5789,-7.3602,-1.0682,0.0093424,75
+clcd_persist,veg,vcf_nontree,lead test,c,-3.1589,1.128,-5.4064,-0.91132,0.0065061,75
+clcd_persist,veg,vcf_nontree,lead test,lead3,0.35444,1.0362,-1.7102,2.4191,0.73327,75
+clcd_persist,veg,vcf_nontree,first differences,c,-2.6507,2.0804,-6.7959,1.4946,0.2066,75
+yrcc_persist,veg,vcf_tree,baseline,c,0.083741,0.29101,-0.49611,0.66359,0.77433,75
+yrcc_persist,veg,vcf_tree,cell trends,c,-0.49482,0.19186,-0.87711,-0.11253,0.011892,75
+yrcc_persist,veg,vcf_tree,lead test,c,-0.24152,0.41239,-1.0632,0.58019,0.55989,75
+yrcc_persist,veg,vcf_tree,lead test,lead3,-0.40408,0.36352,-1.1284,0.32025,0.26992,75
+yrcc_persist,veg,vcf_tree,first differences,c,-0.26829,0.23441,-0.73537,0.19879,0.2561,75
+yrcc_persist,veg,vcf_nontree,baseline,c,-1.5741,0.76273,-3.0939,-0.054333,0.042546,75
+yrcc_persist,veg,vcf_nontree,cell trends,c,2.8094,0.77324,1.2687,4.3501,0.00051344,75
+yrcc_persist,veg,vcf_nontree,lead test,c,-1.885,0.81244,-3.5038,-0.2662,0.023089,75
+yrcc_persist,veg,vcf_nontree,lead test,lead3,-1.9417,0.93736,-3.8094,-0.073985,0.041801,75
+yrcc_persist,veg,vcf_nontree,first differences,c,1.7564,1.097,-0.42945,3.9422,0.11362,75

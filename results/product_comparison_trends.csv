@@ -1,0 +1,101 @@
+treatment,component,var,variant,term,est,se,ci_lo,ci_hi,p,blocks
+clcd_orig,veg,ndvi250,baseline,c,-0.0041249,0.043526,-0.090852,0.082602,0.92475,75
+clcd_orig,veg,ndvi250,cell trends,c,-0.14859,0.04816,-0.24455,-0.052632,0.0028585,75
+clcd_orig,veg,ndvi250,lead test,c,0.0021149,0.054336,-0.10615,0.11038,0.96906,75
+clcd_orig,veg,ndvi250,lead test,lead3,0.015796,0.045768,-0.075398,0.10699,0.73097,75
+clcd_orig,veg,ndvi250,first differences,c,-0.086813,0.051504,-0.18944,0.01581,0.09609,75
+clcd_orig,veg,evi250,baseline,c,-0.099142,0.039806,-0.17846,-0.019827,0.014995,75
+clcd_orig,veg,evi250,cell trends,c,-0.25989,0.046652,-0.35284,-0.16693,3.8933e-07,75
+clcd_orig,veg,evi250,lead test,c,-0.095431,0.050562,-0.19618,0.0053164,0.063028,75
+clcd_orig,veg,evi250,lead test,lead3,0.009394,0.045411,-0.08109,0.099878,0.83668,75
+clcd_orig,veg,evi250,first differences,c,-0.15045,0.05639,-0.26281,-0.038089,0.0093697,75
+clcd_orig,veg,lai500,baseline,c,-0.062891,0.042611,-0.1478,0.022014,0.14421,75
+clcd_orig,veg,lai500,cell trends,c,-0.21616,0.042518,-0.30088,-0.13145,2.693e-06,75
+clcd_orig,veg,lai500,lead test,c,-0.069411,0.051693,-0.17241,0.03359,0.18346,75
+clcd_orig,veg,lai500,lead test,lead3,-0.016507,0.049119,-0.11438,0.081364,0.73778,75
+clcd_orig,veg,lai500,first differences,c,-0.060434,0.052462,-0.16497,0.044099,0.25305,75
+clcd_orig,veg,sif,baseline,c,-0.097472,0.043699,-0.18454,-0.0104,0.028744,75
+clcd_orig,veg,sif,cell trends,c,-0.24826,0.046565,-0.34104,-0.15547,1.0169e-06,75
+clcd_orig,veg,sif,lead test,c,-0.097919,0.053672,-0.20486,0.0090239,0.072126,75
+clcd_orig,veg,sif,lead test,lead3,-0.0011324,0.046711,-0.094205,0.091941,0.98072,75
+clcd_orig,veg,sif,first differences,c,-0.09806,0.05002,-0.19773,0.0016076,0.053713,75
+clcd_orig,veg,pml_ec,baseline,c,-0.089887,0.046237,-0.18202,0.0022426,0.055692,75
+clcd_orig,veg,pml_ec,cell trends,c,-0.14519,0.051882,-0.24857,-0.041816,0.0065417,75
+clcd_orig,veg,pml_ec,lead test,c,-0.081257,0.053848,-0.18855,0.026037,0.13555,75
+clcd_orig,veg,pml_ec,lead test,lead3,0.021847,0.037515,-0.052903,0.096597,0.5621,75
+clcd_orig,veg,pml_ec,first differences,c,-0.081271,0.058558,-0.19795,0.035407,0.16934,75
+clcd_persist,veg,ndvi250,baseline,c,0.1584,0.060616,0.037622,0.27918,0.010859,75
+clcd_persist,veg,ndvi250,cell trends,c,-0.1133,0.10157,-0.31567,0.089071,0.26822,75
+clcd_persist,veg,ndvi250,lead test,c,0.15873,0.088804,-0.018212,0.33568,0.077957,75
+clcd_persist,veg,ndvi250,lead test,lead3,-0.019972,0.093532,-0.20634,0.16639,0.8315,75
+clcd_persist,veg,ndvi250,first differences,c,0.047751,0.087586,-0.12677,0.22227,0.58727,75
+clcd_persist,veg,evi250,baseline,c,0.043377,0.057769,-0.07173,0.15848,0.45511,75
+clcd_persist,veg,evi250,cell trends,c,-0.39211,0.11221,-0.6157,-0.16851,0.00080655,75
+clcd_persist,veg,evi250,lead test,c,0.02585,0.092152,-0.15777,0.20947,0.77987,75
+clcd_persist,veg,evi250,lead test,lead3,0.064362,0.095102,-0.12513,0.25386,0.50067,75
+clcd_persist,veg,evi250,first differences,c,-0.077082,0.10691,-0.29011,0.13594,0.47319,75
+clcd_persist,veg,lai500,baseline,c,0.1096,0.065462,-0.020836,0.24003,0.098304,75
+clcd_persist,veg,lai500,cell trends,c,-0.29288,0.12273,-0.53742,-0.048332,0.019574,75
+clcd_persist,veg,lai500,lead test,c,0.091704,0.09405,-0.095695,0.2791,0.33271,75
+clcd_persist,veg,lai500,lead test,lead3,0.013486,0.094993,-0.17579,0.20276,0.88749,75
+clcd_persist,veg,lai500,first differences,c,0.036253,0.097982,-0.15898,0.23149,0.71244,75
+clcd_persist,veg,sif,baseline,c,0.034301,0.054539,-0.074371,0.14297,0.53134,75
+clcd_persist,veg,sif,cell trends,c,-0.33715,0.11969,-0.57565,-0.098654,0.0062158,75
+clcd_persist,veg,sif,lead test,c,0.036735,0.082181,-0.12701,0.20048,0.65618,75
+clcd_persist,veg,sif,lead test,lead3,0.022432,0.088015,-0.15294,0.19781,0.79954,75
+clcd_persist,veg,sif,first differences,c,-0.023314,0.09905,-0.22068,0.17405,0.81457,75
+clcd_persist,veg,pml_ec,baseline,c,0.08625,0.048057,-0.0095055,0.18201,0.076778,75
+clcd_persist,veg,pml_ec,cell trends,c,-0.12091,0.12256,-0.36511,0.1233,0.3271,75
+clcd_persist,veg,pml_ec,lead test,c,0.04707,0.071191,-0.09478,0.18892,0.51054,75
+clcd_persist,veg,pml_ec,lead test,lead3,0.078872,0.11007,-0.14045,0.29819,0.47589,75
+clcd_persist,veg,pml_ec,first differences,c,-0.011622,0.11405,-0.23888,0.21563,0.91911,75
+yrcc_orig,veg,ndvi250,baseline,c,0.057221,0.053478,-0.049336,0.16378,0.2881,75
+yrcc_orig,veg,ndvi250,cell trends,c,-0.11963,0.062981,-0.24512,0.0058606,0.061397,75
+yrcc_orig,veg,ndvi250,lead test,c,-0.11057,0.084852,-0.27964,0.0585,0.19658,75
+yrcc_orig,veg,ndvi250,lead test,lead3,-0.24361,0.089267,-0.42147,-0.065739,0.007933,75
+yrcc_orig,veg,ndvi250,first differences,c,-0.088265,0.063088,-0.21397,0.03744,0.16597,75
+yrcc_orig,veg,evi250,baseline,c,0.04869,0.044723,-0.040422,0.1378,0.27982,75
+yrcc_orig,veg,evi250,cell trends,c,-0.073893,0.06954,-0.21245,0.064669,0.29142,75
+yrcc_orig,veg,evi250,lead test,c,-0.096857,0.071537,-0.2394,0.045684,0.17988,75
+yrcc_orig,veg,evi250,lead test,lead3,-0.21131,0.087644,-0.38594,-0.036674,0.018392,75
+yrcc_orig,veg,evi250,first differences,c,-0.077134,0.08561,-0.24772,0.093448,0.37052,75
+yrcc_orig,veg,lai500,baseline,c,0.041804,0.043252,-0.044378,0.12799,0.33693,75
+yrcc_orig,veg,lai500,cell trends,c,-0.13993,0.04777,-0.23511,-0.044745,0.0045151,75
+yrcc_orig,veg,lai500,lead test,c,-0.088676,0.077354,-0.24281,0.065456,0.25534,75
+yrcc_orig,veg,lai500,lead test,lead3,-0.18943,0.087784,-0.36435,-0.014521,0.034176,75
+yrcc_orig,veg,lai500,first differences,c,-0.049536,0.059869,-0.16883,0.069755,0.41067,75
+yrcc_orig,veg,sif,baseline,c,0.016662,0.045331,-0.073662,0.10699,0.71425,75
+yrcc_orig,veg,sif,cell trends,c,-0.13541,0.06489,-0.26471,-0.0061175,0.040349,75
+yrcc_orig,veg,sif,lead test,c,-0.11292,0.080288,-0.2729,0.047058,0.16378,75
+yrcc_orig,veg,sif,lead test,lead3,-0.18813,0.08946,-0.36638,-0.0098754,0.038872,75
+yrcc_orig,veg,sif,first differences,c,-0.11258,0.066382,-0.24485,0.019692,0.094109,75
+yrcc_orig,veg,pml_ec,baseline,c,0.014721,0.032805,-0.050644,0.080087,0.65492,75
+yrcc_orig,veg,pml_ec,cell trends,c,-0.14692,0.040237,-0.22709,-0.066742,0.00048391,75
+yrcc_orig,veg,pml_ec,lead test,c,-0.13966,0.056563,-0.25236,-0.02695,0.015857,75
+yrcc_orig,veg,pml_ec,lead test,lead3,-0.22413,0.069016,-0.36165,-0.086611,0.0017512,75
+yrcc_orig,veg,pml_ec,first differences,c,-0.056321,0.069505,-0.19481,0.08217,0.42036,75
+yrcc_persist,veg,ndvi250,baseline,c,0.056358,0.053257,-0.04976,0.16248,0.2934,75
+yrcc_persist,veg,ndvi250,cell trends,c,-0.12229,0.0631,-0.24802,0.003441,0.056437,75
+yrcc_persist,veg,ndvi250,lead test,c,-0.19787,0.082883,-0.36302,-0.03272,0.019527,75
+yrcc_persist,veg,ndvi250,lead test,lead3,-0.28326,0.088232,-0.45906,-0.10745,0.0019616,75
+yrcc_persist,veg,ndvi250,first differences,c,-0.095682,0.064187,-0.22358,0.032213,0.1403,75
+yrcc_persist,veg,evi250,baseline,c,0.047771,0.044561,-0.041018,0.13656,0.28718,75
+yrcc_persist,veg,evi250,cell trends,c,-0.076886,0.069695,-0.21576,0.061984,0.27352,75
+yrcc_persist,veg,evi250,lead test,c,-0.19212,0.076048,-0.34365,-0.040592,0.013664,75
+yrcc_persist,veg,evi250,lead test,lead3,-0.26509,0.091517,-0.44744,-0.082738,0.0049577,75
+yrcc_persist,veg,evi250,first differences,c,-0.08469,0.087271,-0.25858,0.089201,0.33499,75
+yrcc_persist,veg,lai500,baseline,c,0.041339,0.043108,-0.044555,0.12723,0.34069,75
+yrcc_persist,veg,lai500,cell trends,c,-0.14159,0.047825,-0.23688,-0.046293,0.004125,75
+yrcc_persist,veg,lai500,lead test,c,-0.17827,0.088508,-0.35462,-0.0019104,0.047631,75
+yrcc_persist,veg,lai500,lead test,lead3,-0.22902,0.093838,-0.416,-0.042048,0.017054,75
+yrcc_persist,veg,lai500,first differences,c,-0.053749,0.061072,-0.17544,0.06794,0.38166,75
+yrcc_persist,veg,sif,baseline,c,0.015837,0.045191,-0.074209,0.10588,0.727,75
+yrcc_persist,veg,sif,cell trends,c,-0.13808,0.065022,-0.26764,-0.0085234,0.037044,75
+yrcc_persist,veg,sif,lead test,c,-0.20178,0.096045,-0.39315,-0.010407,0.039056,75
+yrcc_persist,veg,sif,lead test,lead3,-0.2332,0.099451,-0.43136,-0.035041,0.021717,75
+yrcc_persist,veg,sif,first differences,c,-0.11886,0.068114,-0.25458,0.016856,0.085123,75
+yrcc_persist,veg,pml_ec,baseline,c,0.014176,0.032636,-0.050852,0.079204,0.66528,75
+yrcc_persist,veg,pml_ec,cell trends,c,-0.14919,0.040423,-0.22973,-0.068642,0.00042488,75
+yrcc_persist,veg,pml_ec,lead test,c,-0.19378,0.06414,-0.32158,-0.065976,0.0034561,75
+yrcc_persist,veg,pml_ec,lead test,lead3,-0.23791,0.071114,-0.3796,-0.096209,0.0012927,75
+yrcc_persist,veg,pml_ec,first differences,c,-0.060758,0.070991,-0.20221,0.080695,0.39484,75

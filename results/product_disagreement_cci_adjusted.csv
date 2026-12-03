@@ -1,0 +1,10 @@
+covariates,term,n,est,se,ci_lo,ci_hi,p,blocks
+none,clcd_persist,63938,-0.077956,0.072014,-0.22145,0.065534,0.28254,75
+none,yrcc_persist,63938,0.1231,0.042637,0.038145,0.20806,0.005093,75
+none,yrcc_persist - clcd_persist,63938,0.20106,0.090144,0.021441,0.38067,0.028753,75
+precipitation,clcd_persist,63938,-0.090631,0.069544,-0.2292,0.047938,0.19654,75
+precipitation,yrcc_persist,63938,0.090943,0.04435,0.002574,0.17931,0.043849,75
+precipitation,yrcc_persist - clcd_persist,63938,0.18157,0.086702,0.0088153,0.35433,0.039665,75
+precipitation and SPEI-3,clcd_persist,63938,-0.10038,0.071028,-0.24191,0.041144,0.16177,75
+precipitation and SPEI-3,yrcc_persist,63938,0.091851,0.044516,0.0031513,0.18055,0.042589,75
+precipitation and SPEI-3,yrcc_persist - clcd_persist,63938,0.19223,0.087789,0.017308,0.36716,0.031698,75

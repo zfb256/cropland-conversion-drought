@@ -1,0 +1,17 @@
+treatment,component,controls,adjust,recovery,conv_treated,conv_control,treated_cells
+orig,chronic,all,year,0.40228,0.13219,0.027175,965
+orig,chronic,all,region,0.36545,0.13111,0.027175,952
+orig,chronic,notyet,year,0.19108,0.13174,0.066366,962
+orig,chronic,notyet,region,0.21626,0.13234,0.066366,894
+orig,acute,all,year,0.42071,0.13126,0.027877,697
+orig,acute,all,region,0.35526,0.12669,0.027877,631
+orig,acute,notyet,year,0.21088,0.12895,0.065796,635
+orig,acute,notyet,region,0.23378,0.12944,0.065796,560
+persist,chronic,all,year,0.4418,0.1428,0.023516,1115
+persist,chronic,all,region,0.43299,0.14236,0.023516,1109
+persist,chronic,notyet,year,0.19558,0.141,0.061805,1092
+persist,chronic,notyet,region,0.20476,0.13979,0.061805,1059
+persist,acute,all,year,0.45589,0.14158,0.024664,954
+persist,acute,all,region,0.4341,0.1393,0.024664,936
+persist,acute,notyet,year,0.19669,0.13819,0.060682,923
+persist,acute,notyet,region,0.20159,0.13457,0.060682,849

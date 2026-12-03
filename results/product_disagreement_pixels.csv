@@ -1,0 +1,17 @@
+quantity,value
+points valid in both products,51131
+converted in CLCD,4202
+converted in YRCC_LPLC,8901
+converted in both,2474
+share of CLCD conversion also converted in YRCC_LPLC,0.58877
+share of YRCC_LPLC conversion also converted in CLCD,0.27795
+kappa,0.2994
+both: same onset within 2 years,0.17987
+both: same onset within 5 years,0.41916
+both: median CLCD minus YRCC_LPLC onset,5
+both: correlation of onset,0.17057
+YRCC_LPLC conversion: vegetation in CLCD 1990,0.54589
+YRCC_LPLC conversion: cropland in CLCD 1990,0.4459
+YRCC_LPLC conversion: grassland in CLCD 1990,0.51916
+CLCD conversion: cropland in YRCC_LPLC 1990,0.83841
+both cropland in 1990,19187

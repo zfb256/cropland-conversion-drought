@@ -1,0 +1,65 @@
+treatment,design,component,var,est,se,ci_lo,ci_hi,p,blocks
+orig,all,chronic,smci50,-0.098988,0.058527,-0.21534,0.01736,0.094398,87
+orig,notyet,chronic,smci50,-0.2441,0.098709,-0.44113,-0.047078,0.015944,68
+orig,notyet + valley never (<800 m),chronic,smci50,-0.1051,0.066707,-0.23796,0.027755,0.11927,77
+orig,notyet + upland never (>=1000 m),chronic,smci50,-0.18973,0.06928,-0.32769,-0.051779,0.0076611,78
+orig,all,chronic,smci100,-0.10623,0.060817,-0.22713,0.014668,0.084251,87
+orig,notyet,chronic,smci100,-0.21696,0.097017,-0.4106,-0.023311,0.028667,68
+orig,notyet + valley never (<800 m),chronic,smci100,-0.11275,0.069469,-0.25111,0.025612,0.10873,77
+orig,notyet + upland never (>=1000 m),chronic,smci100,-0.20444,0.066055,-0.33597,-0.072908,0.0027436,78
+orig,all,chronic,cci,-0.15042,0.053573,-0.25692,-0.043918,0.0061725,87
+orig,notyet,chronic,cci,-0.069305,0.10773,-0.28433,0.14572,0.5222,68
+orig,notyet + valley never (<800 m),chronic,cci,-0.19445,0.059025,-0.31201,-0.076892,0.0014997,77
+orig,notyet + upland never (>=1000 m),chronic,cci,0.0021084,0.043782,-0.085073,0.08929,0.96172,78
+orig,all,chronic,sm,-0.042725,0.0361,-0.11449,0.029039,0.23986,87
+orig,notyet,chronic,sm,0.010131,0.03809,-0.065897,0.086159,0.79107,68
+orig,notyet + valley never (<800 m),chronic,sm,-0.073287,0.03945,-0.15186,0.0052854,0.067086,77
+orig,notyet + upland never (>=1000 m),chronic,sm,0.035456,0.031253,-0.026776,0.097688,0.2601,78
+orig,all,acute,sm,-0.17606,0.081008,-0.33713,-0.014998,0.032531,86
+orig,notyet,acute,sm,0.087315,0.24889,-0.41022,0.58485,0.72692,63
+orig,notyet + valley never (<800 m),acute,sm,-0.14414,0.098253,-0.34,0.051728,0.14673,73
+orig,notyet + upland never (>=1000 m),acute,sm,-0.24087,0.069305,-0.37893,-0.10281,0.00085117,76
+orig,all,acute,smci50,-0.077178,0.11968,-0.31513,0.16077,0.52074,86
+orig,notyet,acute,smci50,0.18419,0.11324,-0.042178,0.41057,0.10891,63
+orig,notyet + valley never (<800 m),acute,smci50,0.010383,0.13497,-0.25867,0.27944,0.93889,73
+orig,notyet + upland never (>=1000 m),acute,smci50,-0.07319,0.088531,-0.24955,0.10317,0.41102,76
+orig,all,acute,smci100,-0.043976,0.124,-0.29052,0.20257,0.72374,86
+orig,notyet,acute,smci100,0.2059,0.13714,-0.068232,0.48004,0.13832,63
+orig,notyet + valley never (<800 m),acute,smci100,-0.0043913,0.14075,-0.28498,0.2762,0.9752,73
+orig,notyet + upland never (>=1000 m),acute,smci100,0.026972,0.094005,-0.1603,0.21424,0.77496,76
+orig,all,acute,pml_etr,-0.34903,0.15979,-0.66674,-0.031318,0.031697,86
+orig,notyet,acute,pml_etr,-0.15326,0.15844,-0.46997,0.16345,0.33713,63
+orig,notyet + valley never (<800 m),acute,pml_etr,-0.42176,0.17541,-0.77143,-0.072081,0.018773,73
+orig,notyet + upland never (>=1000 m),acute,pml_etr,-0.098407,0.14662,-0.39048,0.19367,0.50416,76
+persist,all,chronic,smci50,-0.13541,0.05996,-0.25449,-0.016325,0.026287,93
+persist,notyet,chronic,smci50,-0.14792,0.047278,-0.24249,-0.053353,0.0027089,61
+persist,notyet + valley never (<800 m),chronic,smci50,-0.19614,0.064073,-0.3239,-0.068385,0.0031111,72
+persist,notyet + upland never (>=1000 m),chronic,smci50,-0.12543,0.061991,-0.24875,-0.0021074,0.046298,83
+persist,all,chronic,smci100,-0.13737,0.056915,-0.25041,-0.024336,0.017774,93
+persist,notyet,chronic,smci100,-0.13493,0.048249,-0.23145,-0.038421,0.006929,61
+persist,notyet + valley never (<800 m),chronic,smci100,-0.20646,0.061643,-0.32937,-0.083546,0.0012999,72
+persist,notyet + upland never (>=1000 m),chronic,smci100,-0.12744,0.060131,-0.24706,-0.0078195,0.037085,83
+persist,all,chronic,cci,-0.15516,0.059289,-0.27291,-0.037406,0.01037,93
+persist,notyet,chronic,cci,-0.097807,0.039827,-0.17747,-0.018142,0.01697,61
+persist,notyet + valley never (<800 m),chronic,cci,-0.28855,0.059806,-0.4078,-0.1693,7.7623e-06,72
+persist,notyet + upland never (>=1000 m),chronic,cci,-0.014656,0.051211,-0.11653,0.087218,0.77545,83
+persist,all,chronic,sm,0.021253,0.037069,-0.052369,0.094875,0.56781,93
+persist,notyet,chronic,sm,-0.048745,0.030613,-0.10998,0.012491,0.11658,61
+persist,notyet + valley never (<800 m),chronic,sm,-0.055284,0.040001,-0.13504,0.024476,0.17128,72
+persist,notyet + upland never (>=1000 m),chronic,sm,0.086576,0.032448,0.022027,0.15112,0.0091891,83
+persist,all,acute,sm,-0.26325,0.08944,-0.44089,-0.085617,0.0041095,93
+persist,notyet,acute,sm,0.14201,0.075881,-0.0099408,0.29396,0.066416,58
+persist,notyet + valley never (<800 m),acute,sm,-0.15581,0.10821,-0.37173,0.060119,0.15449,69
+persist,notyet + upland never (>=1000 m),acute,sm,-0.30771,0.07879,-0.46445,-0.15098,0.00019228,83
+persist,all,acute,smci50,-0.073418,0.11689,-0.30557,0.15873,0.53149,93
+persist,notyet,acute,smci50,0.17465,0.073881,0.026711,0.3226,0.021509,58
+persist,notyet + valley never (<800 m),acute,smci50,0.12828,0.12496,-0.12108,0.37765,0.30827,69
+persist,notyet + upland never (>=1000 m),acute,smci50,-0.094415,0.099242,-0.29184,0.10301,0.34422,83
+persist,all,acute,smci100,-0.052672,0.11372,-0.27853,0.17319,0.64434,93
+persist,notyet,acute,smci100,0.22424,0.074042,0.075971,0.37251,0.0036881,58
+persist,notyet + valley never (<800 m),acute,smci100,0.099871,0.12458,-0.14872,0.34846,0.42553,69
+persist,notyet + upland never (>=1000 m),acute,smci100,-0.06235,0.098581,-0.25846,0.13376,0.52884,83
+persist,all,acute,pml_etr,-0.35143,0.15863,-0.66649,-0.036368,0.029204,93
+persist,notyet,acute,pml_etr,-0.28322,0.15252,-0.58864,0.0222,0.068493,58
+persist,notyet + valley never (<800 m),acute,pml_etr,-0.50469,0.17842,-0.86071,-0.14866,0.0061366,69
+persist,notyet + upland never (>=1000 m),acute,pml_etr,-0.19777,0.14445,-0.48513,0.089595,0.17471,83

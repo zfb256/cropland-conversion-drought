@@ -1,0 +1,91 @@
+treatment,component,var,variant,term,est,se,ci_lo,ci_hi,p,blocks
+orig,chronic,smci50,baseline,c,0.0080615,0.039802,-0.070989,0.087112,0.83994,93
+orig,chronic,smci50,cell trends,c,-0.17146,0.066354,-0.30324,-0.039672,0.011341,93
+orig,chronic,smci50,lead test,c,0.091011,0.055919,-0.020049,0.20207,0.10704,93
+orig,chronic,smci50,lead test,lead3,0.090191,0.056502,-0.022028,0.20241,0.11387,93
+orig,chronic,smci50,first differences,c,-0.063231,0.058544,-0.17951,0.053043,0.28294,93
+orig,chronic,smci100,baseline,c,0.043867,0.043102,-0.041737,0.12947,0.31147,93
+orig,chronic,smci100,cell trends,c,-0.1375,0.059596,-0.25586,-0.019137,0.023288,93
+orig,chronic,smci100,lead test,c,0.13952,0.058811,0.022716,0.25633,0.019758,93
+orig,chronic,smci100,lead test,lead3,0.076834,0.059099,-0.040542,0.19421,0.19682,93
+orig,chronic,smci100,first differences,c,-0.033548,0.060979,-0.15466,0.087563,0.58355,93
+orig,chronic,cci,baseline,c,-0.090148,0.063311,-0.21589,0.035592,0.15786,93
+orig,chronic,cci,cell trends,c,-0.073464,0.069644,-0.21178,0.064854,0.29425,93
+orig,chronic,cci,lead test,c,-0.054106,0.063063,-0.17935,0.071143,0.39314,93
+orig,chronic,cci,lead test,lead3,0.0027544,0.045322,-0.087258,0.092767,0.95167,93
+orig,chronic,cci,first differences,c,-0.0080999,0.048364,-0.10416,0.087956,0.86736,93
+orig,chronic,sm,baseline,c,-0.041117,0.044987,-0.13047,0.048232,0.36312,93
+orig,chronic,sm,cell trends,c,0.075891,0.044355,-0.012202,0.16398,0.090453,93
+orig,chronic,sm,lead test,c,-0.064688,0.059437,-0.18274,0.05336,0.27929,93
+orig,chronic,sm,lead test,lead3,-0.025898,0.047331,-0.1199,0.068105,0.58559,93
+orig,chronic,sm,first differences,c,0.033222,0.062235,-0.090382,0.15683,0.59475,93
+orig,acute,sm,baseline,c,0.01209,0.09297,-0.17256,0.19674,0.89682,93
+orig,acute,sm,cell trends,c,0.080145,0.10836,-0.13507,0.29536,0.46142,93
+orig,acute,sm,lead test,c,-0.029392,0.12489,-0.27744,0.21865,0.81447,93
+orig,acute,sm,lead test,lead3,-0.0073779,0.10304,-0.21202,0.19727,0.94307,93
+orig,acute,sm,first differences,c,-0.0014233,0.25028,-0.4985,0.49565,0.99547,93
+orig,acute,smci50,baseline,c,0.082523,0.064636,-0.045848,0.2109,0.2049,93
+orig,acute,smci50,cell trends,c,0.18951,0.13278,-0.074199,0.45322,0.15689,93
+orig,acute,smci50,lead test,c,0.14381,0.13674,-0.12777,0.41539,0.2957,93
+orig,acute,smci50,lead test,lead3,0.040168,0.082317,-0.12332,0.20366,0.62674,93
+orig,acute,smci50,first differences,c,0.23645,0.20698,-0.17464,0.64753,0.25627,93
+orig,acute,smci100,baseline,c,0.10712,0.062044,-0.0161,0.23035,0.087598,93
+orig,acute,smci100,cell trends,c,0.22551,0.1229,-0.01859,0.46961,0.069762,93
+orig,acute,smci100,lead test,c,0.16876,0.12404,-0.077586,0.41511,0.17697,93
+orig,acute,smci100,lead test,lead3,0.12685,0.099727,-0.071215,0.32492,0.20659,93
+orig,acute,smci100,first differences,c,0.1261,0.26155,-0.39337,0.64557,0.63087,93
+orig,acute,pml_etr,baseline,c,0.067102,0.080402,-0.092583,0.22679,0.40612,93
+orig,acute,pml_etr,cell trends,c,0.12476,0.085781,-0.045612,0.29512,0.14925,93
+orig,acute,pml_etr,lead test,c,0.2579,0.077405,0.10416,0.41163,0.0012437,93
+orig,acute,pml_etr,lead test,lead3,0.12495,0.077942,-0.029854,0.27975,0.11235,93
+orig,acute,pml_etr,first differences,c,0.12519,0.25361,-0.3785,0.62887,0.62275,93
+orig,chronic,sms,baseline,c,-0.15163,0.063188,-0.27713,-0.026135,0.018424,93
+orig,chronic,sms,cell trends,c,-0.010685,0.047863,-0.10575,0.084375,0.82384,93
+orig,chronic,sms,lead test,c,-0.22469,0.075247,-0.37414,-0.075247,0.0036207,93
+orig,chronic,sms,lead test,lead3,-0.15341,0.059443,-0.27147,-0.035353,0.011438,93
+orig,chronic,sms,first differences,c,0.025621,0.075638,-0.1246,0.17585,0.73559,93
+persist,chronic,smci50,baseline,c,0.12991,0.072906,-0.014886,0.27471,0.078063,93
+persist,chronic,smci50,cell trends,c,-0.45255,0.12658,-0.70395,-0.20114,0.0005601,93
+persist,chronic,smci50,lead test,c,0.28705,0.10344,0.081621,0.49249,0.0066826,93
+persist,chronic,smci50,lead test,lead3,0.30067,0.1419,0.01884,0.5825,0.036797,93
+persist,chronic,smci50,first differences,c,-0.082159,0.11425,-0.30906,0.14474,0.47388,93
+persist,chronic,smci100,baseline,c,0.1804,0.082409,0.016725,0.34407,0.031125,93
+persist,chronic,smci100,cell trends,c,-0.43233,0.10399,-0.63885,-0.22581,7.2075e-05,93
+persist,chronic,smci100,lead test,c,0.37988,0.12565,0.13033,0.62943,0.0032392,93
+persist,chronic,smci100,lead test,lead3,0.26438,0.15071,-0.034937,0.56369,0.082715,93
+persist,chronic,smci100,first differences,c,0.021215,0.13918,-0.2552,0.29763,0.87918,93
+persist,chronic,cci,baseline,c,-0.18314,0.07934,-0.34072,-0.025566,0.023222,93
+persist,chronic,cci,cell trends,c,-0.27456,0.16368,-0.59964,0.05051,0.096841,93
+persist,chronic,cci,lead test,c,-0.086697,0.078401,-0.24241,0.069014,0.27169,93
+persist,chronic,cci,lead test,lead3,0.061279,0.10238,-0.14206,0.26462,0.55096,93
+persist,chronic,cci,first differences,c,-0.13311,0.096493,-0.32476,0.05853,0.17108,93
+persist,chronic,sm,baseline,c,-0.12931,0.075135,-0.27854,0.019913,0.088601,93
+persist,chronic,sm,cell trends,c,0.1101,0.065862,-0.020708,0.24091,0.097987,93
+persist,chronic,sm,lead test,c,-0.15342,0.085271,-0.32278,0.015933,0.07526,93
+persist,chronic,sm,lead test,lead3,-0.072382,0.10324,-0.27743,0.13266,0.48501,93
+persist,chronic,sm,first differences,c,0.090695,0.071091,-0.050498,0.23189,0.20525,93
+persist,acute,sm,baseline,c,-0.065016,0.18037,-0.42325,0.29321,0.71933,93
+persist,acute,sm,cell trends,c,0.32296,0.21952,-0.11303,0.75895,0.14465,93
+persist,acute,sm,lead test,c,-0.11285,0.22092,-0.5516,0.32591,0.6107,93
+persist,acute,sm,lead test,lead3,-0.098166,0.30873,-0.71133,0.515,0.75123,93
+persist,acute,sm,first differences,c,-0.063525,0.44795,-0.95318,0.82613,0.88754,93
+persist,acute,smci50,baseline,c,0.046399,0.082821,-0.11809,0.21089,0.57668,93
+persist,acute,smci50,cell trends,c,0.4222,0.3255,-0.22427,1.0687,0.19785,93
+persist,acute,smci50,lead test,c,0.12213,0.18817,-0.25159,0.49585,0.51794,93
+persist,acute,smci50,lead test,lead3,0.027078,0.18711,-0.34454,0.39869,0.88525,93
+persist,acute,smci50,first differences,c,0.46303,0.42121,-0.37353,1.2996,0.27451,93
+persist,acute,smci100,baseline,c,0.094466,0.070287,-0.045131,0.23406,0.18225,93
+persist,acute,smci100,cell trends,c,0.54794,0.24471,0.061918,1.034,0.027559,93
+persist,acute,smci100,lead test,c,0.12204,0.16545,-0.20657,0.45065,0.46263,93
+persist,acute,smci100,lead test,lead3,0.26876,0.21784,-0.16388,0.70141,0.22043,93
+persist,acute,smci100,first differences,c,0.43199,0.43557,-0.43308,1.2971,0.3239,93
+persist,acute,pml_etr,baseline,c,-0.076027,0.12061,-0.31558,0.16352,0.53004,93
+persist,acute,pml_etr,cell trends,c,0.092492,0.20997,-0.32453,0.50951,0.66061,93
+persist,acute,pml_etr,lead test,c,0.19226,0.12557,-0.057128,0.44165,0.12917,93
+persist,acute,pml_etr,lead test,lead3,0.12408,0.17769,-0.22883,0.47699,0.48676,93
+persist,acute,pml_etr,first differences,c,0.30364,0.45785,-0.6057,1.213,0.50887,93
+persist,chronic,sms,baseline,c,-0.25986,0.089364,-0.43735,-0.08238,0.0045599,93
+persist,chronic,sms,cell trends,c,-0.11091,0.082178,-0.27412,0.052305,0.18046,93
+persist,chronic,sms,lead test,c,-0.33989,0.08971,-0.51806,-0.16172,0.00026999,93
+persist,chronic,sms,lead test,lead3,-0.23532,0.13254,-0.49855,0.027916,0.079129,93
+persist,chronic,sms,first differences,c,0.077252,0.10433,-0.12996,0.28447,0.46092,93

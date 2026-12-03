@@ -1,0 +1,4 @@
+definition,corr_yearly_change,corr_mean_onset,cells_onset
+persist,0.069108,0.089122,2304
+filtered,0.062101,0.083612,2401
+single,0.10288,0.15188,1860
