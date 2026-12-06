@@ -21,7 +21,10 @@ TWO = ["orig", "persist"]
 
 
 def f(x, d=3):
-    return "" if pd.isna(x) else f"{x:.{d}f}".replace("-", "−")
+    if pd.isna(x):
+        return ""
+    x = round(float(x), d) + 0.0  # no negative zero
+    return (f"{x:,.0f}" if d == 0 and abs(x) >= 10000 else f"{x:.{d}f}").replace("-", "−")
 
 
 def pv(p):
@@ -56,11 +59,11 @@ def smp(x):
 
 def main():
     comp, var, adj = COMP.get, LAB.get, ADJ.get
-    cap = "Cells: estimate (95% CI); p."
+    cap = "Entries: estimate (95% CI); p."
     D3 = {"orig": "Original", "persist": "Persistent", "difference": "Persistent minus original"}
-    md = ["# Supplementary material", "", "Tables S1-S9 of the article.", "",
-          "**Figure S1.** The two response components within a growing season (illustrative values). Months adjacent to drought are excluded.", "",
-          "![](../figures/figS1_components.png)", ""]
+    md = ["# Supporting information", "", "Tables S1-S9 of the article.", "",
+          "![](../figures/figS1_components.png)", "",
+          "**Fig. S1.** The two response components within a growing season (illustrative values). Months adjacent to drought are excluded.", ""]
 
     # S1 stability
     r = pd.read_csv(RES / "definitions_continuous_reversal.csv").set_index("treatment")
@@ -105,7 +108,7 @@ def main():
            table([[DEF[x.definition], f(x.corr_level_2018, 2), f(x.corr_yearly_change, 2), f(x.corr_change_2001_2018, 2)] for x in ag.itertuples()],
                  ["Definition", "Share in 2018 (cells)", "Annual changes 2002–2018 (cell-years)", "Change from 2001 to 2018 (cells)"]), "",
            table([[DEF[k]] + [f(tm.loc[(k, c), "corr"], 2) for c in ("change over 3 years", "change over 5 years", "share net of cell and region-year effects")] for k in TWO],
-                 ["Definition", "Changes over three years", "Changes over five years", "Share net of cell and region-year effects, 2002–2018"]), "",
+                 ["Definition", "Changes over three years", "Changes over five years", "Share net of cell and region-year effects, all cell-years 2002–2018"]), "",
            f"In the {int(on.cells)} cells with a persistent share above 5% in both products in 2018, the mean year of onset (1991–2018) correlated at {f(on['corr'], 2)} and was on "
            f"average {f(on.clcd_minus_yrcc_years, 1)} years later in CLCD.", "",
            "Variants of the persistent definition in both products (onset: cells with a share above 5% in both).", "",
@@ -114,10 +117,10 @@ def main():
            "(e) Persistent conversion at individual 30 m pixels: random points in the common cells that are valid in every map of both products, 1990–2022.", "",
            table([[n, f"{pz[k]:.0f}" if m == 0 else f(pz[k] * m, d)] for k, n, m, d in ip], ["Quantity", "Value"]), "",
            "(f) Share of a true effect proportional to converted area that the continuous design recovers if one product or definition is correct and another is used "
-           "(common cells, 2002–2018; 1 = full recovery). Cells: estimate (95% CI); p for a recovery of zero.", "",
+           "(common cells, 2002–2018; 1 = full recovery). Entries: estimate (95% CI); p for a recovery of zero.", "",
            wide(rv0[rv0.quantity == "recovery"].assign(pair=lambda d: d.truth.map(n10) + " → " + d.used.map(n10)), ["months", "pair"], "adjust", list(a10), full,
                 [{"bg": "Background", "dry": "Drought"}.get, str], ["Months", "Assumed correct → used"], a10), "",
-           "Correlation between the persistent shares of the two products, net of the same effects (background months): "
+           "Correlation between the persistent shares of the two products, net of the same effects, on the background-month cell-years used in estimation: "
            + "; ".join(f"{a10[x.adjust].lower()} {f(x.est, 2)} ({f(x.ci_lo, 2)}, {f(x.ci_hi, 2)})" for x in rv0[(rv0.quantity == "correlation") & (rv0.months == "bg")].itertuples()) + ".", ""]
 
     # S2 independent classes
@@ -132,7 +135,7 @@ def main():
     rows = [[n, int(lc.loc[k, "n"])] + [f(100 * lc.loc[k, c], 1) for c in cs] for k, n in nm.items()]
     rows.insert(8, ["Reversing, vegetation in CLCD in 2021", int(rv.n), f(100 * rv.wc_crop, 1), f(100 * rv.wc_veg, 1), f(100 * rv.fcs2000_veg, 1), "—", f(100 * rv.fcs2021_veg, 1), "—"])
     md += ["**Table S2.** Classes in WorldCover (2021) and GLC_FCS30D (FCS) at random points grouped by their CLCD history, in % of points. "
-           "Vegetation: forest, shrubland or grassland.", "", table(rows, ["Group", "Points"] + list(cs.values())), ""]
+           "Vegetation: forest, shrubland or grassland. Persistent, forest: points mapped as forest in most years after onset.", "", table(rows, ["Group", "Points"] + list(cs.values())), ""]
 
     # S3 NDVI timing
     t = pd.read_csv(RES / "landcover_timing.csv")
@@ -195,10 +198,10 @@ def main():
     md += ["**Table S7.** Binary design in CLCD. (a) The 64 specifications under each definition, 2002–2021. " + cap, "",
            wide(sp, ["component", "var", "baseline", "controls", "adjust"], "treatment", TWO, full, [comp, var, str.capitalize, ctl.get, adj],
                 ["Component", "Product", "Baseline", "Controls", "Adjustment"], DEF), "",
-           "(b) Share of an effect proportional to converted area that the design recovers, with the mean converted share of treated and control cell-years.", "",
+           "(b) Share of an effect proportional to converted area that the design recovers, with the mean converted share of treated and control cell-years. Only treated cells with at least three unconverted years enter, so fewer cells are used than are classed as treated in Section 3.2.", "",
            table([[DEF[x.treatment], COMP[x.component], ctl[x.controls], ADJ[x.adjust], f(x.recovery, 2), f(x.conv_treated), f(x.conv_control), int(x.treated_cells)]
                   for x in rc.itertuples()], ["Definition", "Component", "Controls", "Adjustment", "Recovery", "Treated share", "Control share", "Treated cells"]), "",
-           "(c) Share recovered by the continuous design when the effect is smoothed over 1 (none), 3 or 5 cells (original definition, 2002–2022).", "",
+           "(c) Share recovered by the continuous design when the effect is smoothed over 1 (none), 3 or 5 cells (original definition, GLEAM root-zone moisture, 2002–2022; this sensitivity calculation also uses 2022, which GLEAM v4.3a and CLCD cover although the main analysis ends in 2021).", "",
            table([[COMP[x.component], int(x.kernel_cells), f(x.continuous_year, 2), f(x.continuous_region2, 2)] for x in sm.itertuples()],
                  ["Component", "Kernel (cells)", "Year effects", "Region-year effects"]), ""]
 
@@ -215,7 +218,7 @@ def main():
     mv["q"] = mv.groupby(["sample", "adjust", "treatment"]).p.transform(bh)
     tr = pd.read_csv(RES / "definitions_designs_trends.csv")
     wq = lambda x: full(x) + ("" if pd.isna(x.q) else f"; q {pv(x.q)}")
-    md += ["**Table S8.** Continuous design in CLCD, 2002–2021: response per 10 pp of converted share by definition. Cells: estimate (95% CI); p; "
+    md += ["**Table S8.** Continuous design in CLCD, 2002–2021: response per 10 pp of converted share by definition. Entries: estimate (95% CI); p; "
            "Benjamini–Hochberg q over the eight main outcomes (none for GLEAM surface). (a) Fixed baseline; the difference was computed for the main specification.", "",
            wide(a, ["component", "var", "sample", "adjust"], "treatment", list(D3), wq, [comp, var, smp, adj], ["Component", "Product", "Cells", "Adjustment"], D3), "",
            "(b) Moving baseline; treatment: converted share minus its mean over the preceding five years.", "",

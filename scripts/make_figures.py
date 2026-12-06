@@ -1,4 +1,4 @@
-"""Figures 1-5 and S1 of the article, drawn from the result tables."""
+"""Figures 1-6 and S1 of the article, drawn from the input grids and result tables."""
 import sys
 from pathlib import Path
 
@@ -8,10 +8,13 @@ import geopandas as gpd
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+import shapely
+import xarray as xr
+from matplotlib import patheffects
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fig1_design import panel_b
-from grid import LAT, LON, ROOT
+from grid import LAT, LON, PROC, ROOT
 from product_comparison import shares as shares2
 
 FIG, RES = ROOT / "figures", ROOT / "results"
@@ -45,6 +48,58 @@ def legend(fig, y, keys=("orig", "persist")):
 
 
 def fig1():
+    """Study area: elevation, catchments and study cells."""
+    _, common, _ = shares2()
+    cells = np.sort(pd.read_parquet(PROC / "grid_panel_fixed.parquet", columns=["cell"]).cell.unique())
+    files = sorted((ROOT / "data/hydromlyr/0_basin_boundary").glob("*.shp"))
+    g = gpd.GeoSeries([gpd.read_file(f).to_crs(4326).union_all() for f in files], crs=4326)
+    area = gpd.GeoSeries([g.union_all()], crs=4326)
+    z = xr.open_dataset(ROOT / "data/cmfd/raw/elev_CMFD_V0200_B-00_fx_010deg.nc").elev.isel(time=0).load()
+    x0, y0, x1, y1 = area.total_bounds
+    fig, axs = plt.subplots(2, 1, figsize=(8.0, 7.9), gridspec_kw={"hspace": 0.2})
+    sub = z.sel(lat=slice(31.5, 42.5), lon=slice(95, 119.5))
+    lon, lat = np.meshgrid(sub.lon, sub.lat)
+    inside = shapely.contains_xy(area.iloc[0], lon, lat)
+    kw = {"cmap": "gist_earth", "vmin": -1200, "vmax": 5000, "shading": "nearest", "rasterized": True}
+    axs[0].pcolormesh(sub.lon, sub.lat, sub.where(inside), **kw)
+    im = plt.cm.ScalarMappable(plt.Normalize(0, 5000), matplotlib.colors.ListedColormap(plt.get_cmap("gist_earth")(np.linspace(1200 / 6200, 1, 256))))
+    g.boundary.plot(ax=axs[0], color="0.35", lw=0.3)
+    fig.colorbar(im, ax=axs[0], fraction=0.025, pad=0.015).set_label("Elevation (m)", fontsize=7)
+    halo = [patheffects.withStroke(linewidth=1.8, foreground="white")]
+    for x, y, n in [(107.4, 41.0, "Hetao Plain"), (109.3, 37.5, "Loess hills"), (108.3, 34.35, "Wei valley"), (111.9, 36.3, "Fen valley"), (105.6, 36.1, "Loess plateaus\nand hills"),
+                    (99.6, 34.6, "Upper reaches"), (116.6, 36.6, "Lower reaches")]:
+        axs[0].text(x, y, n, fontsize=6.5, ha="center", va="center", path_effects=halo)
+    img = np.full((LAT.size, LON.size), np.nan)
+    img[cells // LON.size, cells % LON.size] = 0
+    img[common // LON.size, common % LON.size] = 1
+    col = ["#b9a3cf", "#3f7f93"]
+    axs[1].pcolormesh(LON, LAT, img, cmap=matplotlib.colors.ListedColormap(col), vmin=0, vmax=1, shading="nearest", rasterized=True)
+    area.boundary.plot(ax=axs[1], color="0.3", lw=0.5)
+    axs[1].vlines(np.arange(95, 121, 2), 32, 42, color="0.45", lw=0.5, ls=":")
+    axs[1].hlines(np.arange(32, 43, 2), 95, 119, color="0.45", lw=0.5, ls=":")
+    n = (common.size, cells.size - common.size)
+    axs[1].legend([plt.Rectangle((0, 0), 1, 1, color=c) for c in col[::-1]], [f"Both products ({n[0]} cells)", f"CLCD only ({n[1]} cells)"],
+                  fontsize=6.5, loc="upper left", framealpha=0.95, edgecolor="none")
+    for ax, s in zip(axs, ("(a) Elevation and catchments", "(b) Study cells")):
+        ax.set_aspect(1 / np.cos(np.deg2rad(37)))
+        ax.set(xlim=(x0 - 0.3, x1 + 0.3), ylim=(31.9, 42.1), xlabel="Longitude (°E)", ylabel="Latitude (°N)")
+        ax.set_title(s, loc="left", fontsize=8)
+    fig.canvas.draw()
+    b0, b1 = axs[0].get_position(), axs[1].get_position()
+    axs[1].set_position([b0.x0, b1.y0 + (b1.height - b0.height) / 2, b0.width, b0.height])
+    ins = axs[0].inset_axes([0.0, 0.66, 0.25, 0.34])
+    c = z.coarsen(lat=2, lon=2).mean()
+    ins.pcolormesh(c.lon, c.lat, c, **kw)
+    ins.set_facecolor("#dfe9f0")
+    area.plot(ax=ins, color="#c0392b", alpha=0.75)
+    ins.set_aspect("auto")
+    ins.set(xticks=[], yticks=[], xlim=(70, 140), ylim=(15, 55), xlabel="", ylabel="")
+    for s in ins.spines.values():
+        s.set(visible=True, lw=0.5)
+    save(fig, "fig1_study_area.png")
+
+
+def fig2():
     _, _, s = shares2()
     geom = gpd.GeoSeries([pd.concat([gpd.read_file(f) for f in sorted((ROOT / "data/hydromlyr/0_basin_boundary").glob("*.shp"))])
                          .to_crs(4326).union_all()])
@@ -97,14 +152,14 @@ def fig1():
     fig.legend([plt.Line2D([], [], ls="")] + h, ["(e) assumed correct → used:"] + n, frameon=False, fontsize=6.5, ncol=4, loc="upper center",
                bbox_to_anchor=(0.52, -0.015), handletextpad=0.3, columnspacing=1.2)
     ax.set_title("(e) Recovery", loc="left", fontsize=8)
-    save(fig, "fig1_treatment.png")
+    save(fig, "fig2_treatment.png")
     for k in ("persist", "yrcc"):
         x = m[T9[k]]
         print(k, "stock 2018", round(x[2018], 2), "onset 1998-2005:", round((x[2005] - x[1997]) / x[2018], 3), "onset by 2001:", round(x[2001] / x[2018], 3),
               "by 1998:", round(x[1998] / x[2018], 3))
 
 
-def fig2():
+def fig3():
     d = pd.read_csv(RES / "landcover_check.csv", index_col=0)
     g = ["persist", "reversing", "stable"]
     fig, axs = plt.subplots(1, 3, figsize=(7.2, 2.7), gridspec_kw={"wspace": 0.58, "width_ratios": [1.3, 1, 1.15]})
@@ -136,10 +191,10 @@ def fig2():
     ax.plot(x, t.est, "o-", color=C["persist"], ms=3, lw=1.2)
     ax.set(xlabel="Years relative to mapped onset", ylabel="NDVI relative to stable cropland")
     ax.set_title("(c) MODIS NDVI, persistent points", loc="left", fontsize=8)
-    save(fig, "fig2_independent.png")
+    save(fig, "fig3_independent.png")
 
 
-def fig3():
+def fig4():
     f = pd.read_csv(RES / "definition_differences_diffveg.csv")
     f = f[(f.months == "bg") & (f["sample"] == "all cells")].set_index(["term", "var"])
     g = pd.read_csv(RES / "product_comparison_veg.csv")
@@ -172,10 +227,10 @@ def fig3():
     ax.set_title("(c) Trend specifications", loc="left", fontsize=8)
     fig.supxlabel("Effect per 10 pp of converted share (standardised anomaly)", fontsize=7.5, y=0.0)
     legend(fig, -0.02, ("orig", "persist", "yrcc"))
-    save(fig, "fig3_vegetation.png")
+    save(fig, "fig4_vegetation.png")
 
 
-def fig4():
+def fig5():
     s = pd.read_csv(RES / "definitions_designs_spec.csv").set_index(["component", "var", "controls", "adjust", "baseline", "treatment"])
     cols = [("all", "year", "Conventional: all controls,\nyear effects"),
             ("notyet", "region", "Within region: later-converted\ncontrols, region-year effects")]
@@ -200,10 +255,10 @@ def fig4():
                 ax.text(-0.02, 1.02, title, transform=ax.transAxes, fontsize=8)
     fig.supxlabel("Effect on converted cells (standardised anomaly)", fontsize=7.5, y=0.04)
     legend(fig, 0.035)
-    save(fig, "fig4_binary.png")
+    save(fig, "fig5_binary.png")
 
 
-def fig5():
+def fig6():
     m = pd.read_csv(RES / "definitions_continuous_main.csv").assign(k=lambda d: d["sample"] + d.adjust)
     t = pd.read_csv(RES / "definitions_designs_trends.csv")
     t = t[t.term == "c"].assign(k=lambda d: d.variant)
@@ -231,7 +286,7 @@ def fig5():
     fig.text(0.77, 1.0, "(b) Two products, 2002–2018", fontsize=8, ha="center")
     fig.supxlabel("Effect per 10 pp of converted share (standardised anomaly)", fontsize=7.5, y=0.0)
     legend(fig, -0.01, ("orig", "persist", "yrcc"))
-    save(fig, "fig5_continuous.png")
+    save(fig, "fig6_continuous.png")
 
 
 def fig_si():
@@ -243,6 +298,6 @@ def fig_si():
 
 
 if __name__ == "__main__":
-    for f in (fig1, fig2, fig3, fig4, fig5, fig_si):
+    for f in (fig1, fig2, fig3, fig4, fig5, fig6, fig_si):
         f()
     print("ok")

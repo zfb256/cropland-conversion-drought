@@ -67,20 +67,20 @@ def panel_b(ax):
     bg = a[~dry & ~near].mean()
     dr = a[dry].mean()
     ax.axhline(0, color="0.3", lw=0.6)
-    ax.hlines(bg, 3.5, 10.5, color=C_T, ls="--", lw=1)
+    ax.hlines(bg, 3.5, 10.45, color=C_T, ls="--", lw=1)
     ax.hlines(dr, 6.5, 8.5, color=C_N, ls="--", lw=1)
     ax.annotate("", xy=(10.3, bg), xytext=(10.3, 0), arrowprops=dict(arrowstyle="->", color=C_T, lw=1))
-    ax.text(10.5, bg / 2 - 0.15, "chronic\ncomponent\n$A^{bg}$", color=C_T, va="center", fontsize=6.5)
+    ax.text(10.6, bg / 2 - 0.15, "chronic\ncomponent\n$A^{bg}$", color=C_T, va="center", fontsize=6.5)
     ax.annotate("", xy=(8.75, dr), xytext=(8.75, bg), arrowprops=dict(arrowstyle="->", color=C_N, lw=1))
     ax.text(8.9, (dr + bg) / 2, "drought\namplification\n$A^{dry}-A^{bg}$", color=C_N, va="center", fontsize=6.5)
     ax.set_xticks(m, ["Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct"])
-    ax.set_xlim(3.4, 12.6)
-    ax.set_ylim(-2.3, 0.15)
+    ax.set_xlim(3.4, 12.2)
+    ax.set_ylim(-1.8, 0.15)
     ax.set_ylabel("Standardised anomaly")
     ax.legend(handles=[Patch(color=C_N, label="Drought month (SPEI-3 ≤ −1)"),
                        Patch(color="#aaaaaa", label="Adjacent month (excluded)"),
-                       Patch(color=C_T, label="Background month")], frameon=False, loc="lower left", fontsize=6.3, ncol=1,
-              bbox_to_anchor=(0.0, -0.02))
+                       Patch(color=C_T, label="Background month")], frameon=False, loc="upper center", fontsize=6.3, ncol=3,
+              bbox_to_anchor=(0.46, -0.1), columnspacing=1.2, handletextpad=0.5)
     ax.set_title("(b) Response components (illustrative)", loc="left", fontsize=8)
 
 
